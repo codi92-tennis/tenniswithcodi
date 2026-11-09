@@ -29,12 +29,12 @@
   }
   img{max-width:100%;display:block}
   .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
-  h1,h2,h3,.brand{font-family:'Anton',sans-serif;font-weight:400;line-height:0.95;text-transform:uppercase;letter-spacing:0.5px}
+  h1,h2,h3,.brand{font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-weight:400;line-height:0.95;text-transform:uppercase;letter-spacing:0.5px}
 
   /* NAV */
   header.nav{
     position:sticky;top:0;top:env(safe-area-inset-top,0px);z-index:50;
-    background:rgba(247,244,236,0.9);backdrop-filter:blur(8px);
+    background:rgba(247,244,236,0.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
     border-bottom:1px solid var(--line);
   }
   .nav-inner{max-width:1120px;margin:0 auto;padding:16px 28px;display:flex;align-items:center;justify-content:space-between}
@@ -68,6 +68,7 @@
       linear-gradient(rgba(255,255,255,.14) 1px, transparent 1px),
       linear-gradient(90deg, rgba(255,255,255,.14) 1px, transparent 1px);
     background-size:64px 64px;
+    -webkit-mask-image:radial-gradient(ellipse at 70% 30%, black, transparent 75%);
     mask-image:radial-gradient(ellipse at 70% 30%, black, transparent 75%);
     pointer-events:none;
   }
@@ -129,6 +130,8 @@
     display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;
     background:var(--white);color:#9a9384;font-size:13px;font-weight:600;text-align:center;padding:20px;
   }
+
+  .info-dev{position: relative; left: 150%;}
   .photo-slot .ic{width:40px;height:40px;border-radius:50%;border:2px solid var(--line)}
   .badges{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
   .badge{
@@ -138,7 +141,7 @@
   .badge::before{content:"";width:8px;height:8px;background:var(--yellow);border-radius:50%}
   .about-copy ul{list-style:none;margin-top:24px;display:flex;flex-direction:column;gap:14px}
   .about-copy li{display:flex;gap:14px;font-size:15px;line-height:1.5}
-  .about-copy li .num{font-family:'Anton',sans-serif;color:var(--yellow);-webkit-text-stroke:1px var(--ink);font-size:20px;min-width:26px}
+  .about-copy li .num{font-family:'Anton',Impact,'Arial Narrow',sans-serif;color:var(--yellow);-webkit-text-stroke:1px var(--ink);font-size:20px;min-width:26px}
 
   /* PROGRAMME */
   .programme{background:var(--ink);color:var(--white)}
@@ -148,7 +151,7 @@
   .prog-card{
     background:#1b212a;border:1px solid #2a323d;border-radius:4px;padding:32px;
   }
-  .prog-card .big{font-family:'Anton',sans-serif;font-size:clamp(40px,6vw,64px);color:var(--yellow);line-height:0.9}
+  .prog-card .big{font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-size:clamp(40px,6vw,64px);color:var(--yellow);line-height:0.9}
   .prog-card p{margin-top:12px;color:#c7ccd6;font-size:14px;line-height:1.6}
   .prog-list{display:flex;flex-direction:column;gap:22px}
   .prog-list .row{display:flex;gap:16px;align-items:flex-start}
@@ -165,8 +168,8 @@
   }
   .plan-card:hover{transform:translateY(-6px);box-shadow:0 18px 30px -18px rgba(18,22,28,.25)}
   .plan-card .top-strip{position:absolute;top:0;left:0;right:0;height:5px;background:var(--yellow)}
-  .plan-card h3{font-family:'Anton',sans-serif;font-size:24px;margin-bottom:6px}
-  .plan-card .price{font-family:'Anton',sans-serif;color:var(--blue);font-size:15px;letter-spacing:1px;margin-bottom:16px}
+  .plan-card h3{font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-size:24px;margin-bottom:6px}
+  .plan-card .price{font-family:'Anton',Impact,'Arial Narrow',sans-serif;color:var(--blue);font-size:15px;letter-spacing:1px;margin-bottom:16px}
   .plan-card p{font-size:14px;color:#5b5f66;line-height:1.6}
   .plan-card .soon{display:inline-block;margin-top:18px;font-size:12px;font-weight:700;color:#9a9384;border:1px dashed var(--line);padding:6px 12px;border-radius:2px}
   @media (max-width:720px){ .plans,.about-grid,.prog-grid{grid-template-columns:1fr} }
@@ -180,7 +183,7 @@
   }
   .ig-mock .screen{aspect-ratio:4/5;border-radius:8px;background:linear-gradient(180deg,#2a5bdc,#1c4fd1);display:flex;flex-direction:column;justify-content:flex-end;padding:20px;position:relative;overflow:hidden}
   .ig-mock .screen::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-35deg,rgba(255,255,255,.05) 0 2px,transparent 2px 26px)}
-  .ig-mock .screen h4{font-family:'Anton',sans-serif;color:var(--yellow);font-size:30px;position:relative;text-transform:uppercase}
+  .ig-mock .screen h4{font-family:'Anton',Impact,'Arial Narrow',sans-serif;color:var(--yellow);font-size:30px;position:relative;text-transform:uppercase}
   .ig-mock .screen span{position:relative;color:var(--white);font-size:12px;font-weight:600;letter-spacing:1px;margin-top:6px;display:block}
   .ig-mock .handle{color:var(--white);font-size:13px;font-weight:700;margin-top:14px;text-align:center;letter-spacing:.5px}
   .content-copy ul{list-style:none;display:flex;flex-direction:column;gap:16px;margin-top:24px}
@@ -190,7 +193,7 @@
   /* LIEUX */
   .lieux-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:44px}
   .lieu-card{border:1px solid var(--line);background:var(--white);padding:28px;border-radius:4px}
-  .lieu-card h3{font-family:'Anton',sans-serif;font-size:22px;margin-bottom:8px}
+  .lieu-card h3{font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-size:22px;margin-bottom:8px}
   .lieu-card p{font-size:14px;color:#5b5f66;line-height:1.6}
 
   /* CONTACT */
@@ -210,16 +213,46 @@
   .agenda-scroll{overflow-x:auto;padding-bottom:6px;margin-top:36px}
   .hour-grid{display:grid;grid-template-columns:52px repeat(7,minmax(84px,1fr));gap:6px;min-width:760px}
   .hour-grid .hcell{font-size:12px;font-weight:700;color:#6b6f77;display:flex;align-items:center;justify-content:flex-end;padding-right:6px}
-  .hour-grid .daylabel{font-family:'Anton',sans-serif;font-size:13px;text-align:center;letter-spacing:.5px;padding-bottom:2px}
+  .hour-grid .daylabel{font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-size:13px;text-align:center;letter-spacing:.5px;padding-bottom:2px}
   .hour-grid .slot{font-size:11px;padding:8px 4px;border-radius:3px;font-weight:700;text-align:center;border:1px solid transparent;transition:.15s ease}
-  .hour-grid .slot.dispo{background:var(--yellow);color:var(--ink)}
-  .hour-grid .slot.pris{background:transparent;border-color:var(--line);color:#b7b0a0;text-decoration:line-through}
-  .hour-grid.dark .slot.pris{border-color:#2a323d;color:#5b6270}
+  .hour-grid .slot.dispo{background:var(--c,var(--yellow));color:var(--t,var(--ink))}
+  .hour-grid .slot.pris{background:transparent;border-color:var(--line);border-left:4px solid var(--c,var(--line));color:#b7b0a0;text-decoration:line-through}
+  .hour-grid.dark .slot.pris{border-color:#2a323d;color:#8b93a1}
+  .hour-grid.dark .slot.pris{border-left-color:var(--c,#2a323d)}
   .hour-grid.dark .daylabel{color:#fff}
   .hour-grid.dark .hcell{color:#9aa2ad}
   .hour-grid.admin .slot{cursor:pointer}
   .hour-grid.admin .slot:hover{transform:translateY(-1px);outline:2px solid var(--blue)}
   .agenda-note{margin-top:18px;font-size:13px;color:#6b6f77}
+  .hour-grid.admin{user-select:none;-webkit-user-select:none}
+  .hour-grid.filtering .slot:not(.on){opacity:.15}
+  .legend-title{margin-top:34px;font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-size:15px;letter-spacing:.5px;text-transform:uppercase}
+  .clubs-legend{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+  .club-card{display:flex;gap:12px;text-align:left;background:var(--white);border:1px solid var(--line);border-radius:4px;padding:14px;cursor:pointer;font-family:inherit;color:var(--ink);transition:transform .2s ease,box-shadow .2s ease}
+  .club-card:hover{transform:translateY(-2px);box-shadow:0 12px 22px -16px rgba(18,22,28,.35)}
+  .club-card.active{outline:2px solid var(--ink)}
+  .club-dot{width:14px;height:14px;border-radius:50%;background:var(--c);flex:none;margin-top:3px}
+  .club-body{display:flex;flex-direction:column;gap:3px;font-size:12px;line-height:1.45;color:#5b5f66}
+  .club-body strong{font-size:14px;color:var(--ink)}
+  .club-body em{font-style:normal;font-weight:600;color:var(--ink)}
+  .club-tr{color:var(--blue);font-weight:600}
+  .legend-hint{margin-top:16px;font-size:12px;color:#6b6f77}
+  @media (max-width:900px){ .clubs-legend{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:560px){ .clubs-legend{grid-template-columns:1fr} }
+  .palette{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .palette .tool{display:flex;align-items:center;gap:8px;font-family:inherit;font-size:12px;font-weight:700;padding:8px 12px;border:2px solid #2a323d;background:transparent;color:#fff;border-radius:2px;cursor:pointer}
+  .palette .tool.active{border-color:var(--yellow)}
+  .palette .tool i{width:12px;height:12px;border-radius:50%;display:inline-block;border:1px solid rgba(255,255,255,.35)}
+  .social-plan{margin-top:60px;border-top:1px solid #2a323d;padding-top:40px}
+  .social-plan h3{font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-size:clamp(24px,3.4vw,34px);text-transform:uppercase;letter-spacing:.5px;line-height:1}
+  .social-plan .src{margin-top:8px;font-size:13px;font-weight:700;color:var(--yellow)}
+  .social-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+  .social-item{background:#1b212a;border:1px solid #2a323d;border-radius:4px;padding:24px}
+  .social-item .num{font-family:'Anton',Impact,'Arial Narrow',sans-serif;color:var(--yellow);font-size:26px}
+  .social-item h4{font-size:16px;font-weight:700;margin:8px 0 6px}
+  .social-item p{font-size:14px;color:#c7ccd6;line-height:1.55}
+  @media (max-width:820px){ .social-grid{grid-template-columns:1fr} }
+
 
   /* ADMIN ZONE */
   .admin-zone{background:var(--ink);padding:80px 0;border-top:1px solid #2a323d;display:none}
@@ -232,9 +265,10 @@
     width:100%;padding:12px 14px;border-radius:2px;border:1px solid #2a323d;background:#1b212a;color:var(--white);
     font-family:'Work Sans',sans-serif;font-size:14px;
   }
-  .contact-form textarea{resize:vertical;min-height:90px}
+  .contact-form textarea{resize:none;min-height:90px}
   .contact-form input:focus,.contact-form textarea:focus{outline:2px solid var(--yellow)}
   .contact-form button{margin-top:6px}
+  .contact-mini a{color:inherit;text-decoration:none;font-weight:600;border-bottom:1px solid rgba(18,22,28,.3)}
   .contact-mini{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:13px;color:#4a4534}
 
   /* RESERVATION */
@@ -263,6 +297,65 @@
   .plan-card .btn-fill{
     margin-top: 15px;
     border-radius: 15px;
+  }
+
+
+  /* AGENDA MOBILE : vue par jour */
+  .hour-grid.daylist{display:block;min-width:0;grid-template-columns:none}
+  .daytabs{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:14px}
+  .daytabs button{font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-size:13px;letter-spacing:.5px;min-height:44px;padding:0;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:2px;cursor:pointer}
+  .daytabs button.active{background:var(--ink);color:var(--white)}
+  .hour-grid.dark .daytabs button{border-color:#2a323d;color:#fff}
+  .hour-grid.dark .daytabs button.active{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+  .dl-title{font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-size:20px;text-transform:uppercase;letter-spacing:.5px;margin-bottom:12px}
+  .hour-grid.dark .dl-title{color:#fff}
+  .daylist-rows{display:flex;flex-direction:column;gap:6px}
+  .dl-row{display:grid;grid-template-columns:42px 1fr;gap:8px;align-items:stretch}
+  .hour-grid .dl-row .slot{min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 12px;font-size:13px;text-align:left}
+  .dl-row .slot span:last-child{font-size:11px;font-weight:700;opacity:.8;white-space:nowrap}
+
+
+  .static-agenda details{border:1px solid var(--line);background:var(--white);border-radius:4px;margin-bottom:8px}
+  .static-agenda summary{padding:14px;font-family:'Anton',Impact,sans-serif;font-size:16px;text-transform:uppercase;letter-spacing:.5px;cursor:pointer}
+  .static-agenda .daylist-rows{padding:0 12px 12px}
+  .static-note{font-size:13px;color:#6b6f77;margin-bottom:12px;line-height:1.5}
+
+
+  .badge-alt{border-style:dashed;font-weight:600}
+  .plan-extra{margin-top:24px;border:2px dashed var(--line);border-radius:4px;padding:24px 28px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--white)}
+  .plan-extra h3{font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-size:20px;margin-bottom:6px}
+  .plan-extra p{font-size:14px;color:#5b5f66;line-height:1.6;max-width:600px}
+
+  /* MOBILE */
+  @media (max-width:720px){
+    .wrap,.hero-inner{padding-left:20px;padding-right:20px}
+    .nav-inner{padding:12px 20px}
+    .brand{font-size:17px}
+    .nav-inner .btn{font-size:13px;padding:10px 14px;min-height:40px}
+    .btn{min-height:46px;display:inline-flex;align-items:center;justify-content:center}
+    section{padding:56px 0}
+    .hero{padding:40px 0 48px}
+    .hero-inner{gap:30px}
+    .hero p.sub{font-size:16px;margin-top:16px}
+    .hero .cta-row{margin-top:26px}
+    .hero .cta-row .btn{flex:1 1 100%}
+    .hero-photo{max-width:100%;aspect-ratio:4/3}
+    .content-wrap,.contact .wrap,.about-grid,.prog-grid{grid-template-columns:1fr;gap:32px}
+    .about-grid,.prog-grid,.content-wrap{margin-top:28px}
+    .prog-card,.plan-card,.lieu-card,.contact-form,.contact-box{padding:22px}
+    .plans,.lieux-grid{margin-top:28px;gap:16px}
+    .agenda-scroll{margin-top:22px}
+    .social-plan{margin-top:40px;padding-top:30px}
+    .admin-zone{padding:56px 0}
+    .res-form{margin-top:26px}
+    .res-form button{justify-self:stretch}
+    input,select,textarea{font-size:16px !important}
+    .contact-mini{gap:12px}
+    footer .wrap{flex-direction:column;align-items:flex-start}
+  }
+  @media (max-width:560px){
+    .clubs-legend{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:8px;margin-right:-20px;padding-right:20px;-webkit-overflow-scrolling:touch}
+    .club-card{flex:0 0 82%;scroll-snap-align:start}
   }
 
   @media (prefers-reduced-motion: reduce){
@@ -299,7 +392,7 @@
         </svg>
         <h1 class="title">TENNIS WITH<br>CODI<small>Coaching individuel &amp; duo avec Adrien Codino</small></h1>
       </div>
-      <p class="sub">Un accompagnement de tennis sur-mesure, en solo ou à deux — technique, tactique et régularité, pour progresser vraiment, quel que soit votre niveau.</p>
+      <p class="sub">Un accompagnement de tennis sur-mesure, en solo ou à deux (cours collectif possible sur demande) — technique, tactique et régularité, pour progresser vraiment, quel que soit votre niveau.</p>
       <div class="hero-socials">
         <a href="https://www.instagram.com/tenniswithcodi" target="_blank" rel="noopener" aria-label="Instagram">
           <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>
@@ -332,14 +425,15 @@
       </div>
       <div class="about-copy">
         <p class="lead">Diplômé et certifié, j'entraîne sur Paris et proche banlieue (92/78). 
-          Sur Instagram et Tiktok, "Tennis with Codi", je décortique toutes les 2 semaines une erreur ou un point 
+          Sur les réseaux (Instagram, TikTok et YouTube), "Tennis with Codi", je décortique toutes les 2 semaines une erreur ou un point 
           technique précis — la même exigence que j'apporte à mes séances en petit comité.</p>
         <div class="badges">
           <div class="badge">Coach diplômé &amp; certifié</div>
           <div class="badge">1 à 2 élèves max / séance</div>
+          <div class="badge badge-alt">Cours collectif sur demande</div>
         </div>
         <ul>
-          <li><span class="num">01</span> Un travail individuel ou en duo, jamais en groupe — pour corriger vite et bien.</li>
+          <li><span class="num">01</span> Un travail individuel ou en duo pour corriger vite et bien. Un cours collectif (2 élèves et +) reste possible, à titre exceptionnel et sur demande.</li>
           <li><span class="num">02</span> Une pédagogie visuelle, la même que sur mes vidéos : un point ciblé à la fois.</li>
           <li><span class="num">03</span> Un programme pensé pour progresser sur la durée, pas juste sur une séance.</li>
         </ul>
@@ -355,12 +449,22 @@
     <div class="prog-grid">
       <div class="prog-card">
         <div class="big">Gratuit</div>
-        <p>Le programme d'entraînement : une séance hebdomadaire gratuite, partagée sur les réseaux (Instagram, TikTok, YouTube), pour travailler dans la durée tous les aspects du tennis — technique, tactique, physique et mental.</p>
+        <p>Le programme d'entraînement : une séance gratuite toutes les 2 semaines, partagée sur les réseaux (Instagram, TikTok et YouTube), pour travailler dans la durée tous les aspects du tennis — technique, tactique, physique et mental.</p>
       </div>
       <div class="prog-list">
         <div class="row"><div class="tick"></div><div><h3>Modulable à tout niveau</h3><p>Débutant ou joueur confirmé, le contenu de chaque séance s'ajuste à votre niveau et à vos objectifs.</p></div></div>
         <div class="row"><div class="tick"></div><div><h3>Tous les aspects du jeu</h3><p>Coup droit, revers, service, tactique de match, préparation physique — tout est détaillé</p></div></div>
-        <div class="row"><div class="tick"></div><div><h3>Suivi entre les séances</h3><p>Une vidéo de training toutes les 2 semaines sur Instagram et Tiktok pour prolonger le travail fait sur le court.</p></div></div>
+        <div class="row"><div class="tick"></div><div><h3>Suivi entre les séances</h3><p>Une vidéo de training toutes les 2 semaines sur les réseaux (Instagram, TikTok et YouTube) pour prolonger le travail fait sur le court.</p></div></div>
+      </div>
+    </div>
+
+    <div class="social-plan">
+      <h3>Sur mes réseaux : 2 à 3 vidéos par semaine</h3>
+      <div class="src">Instagram, TikTok et YouTube</div>
+      <div class="social-grid">
+        <div class="social-item"><span class="num">01</span><h4>Coaching ciblé</h4><p>Des thèmes précis, faciles à retenir, pour corriger un point à la fois.</p></div>
+        <div class="social-item"><span class="num">02</span><h4>Une séance gratuite</h4><p>Une séance de mon programme d’entraînement, une fois toutes les 2 semaines.</p></div>
+        <div class="social-item"><span class="num">03</span><h4>Concepts de tennis</h4><p>Des notions autour du jeu pour vous aider à progresser.</p></div>
       </div>
     </div>
   </div>
@@ -370,7 +474,7 @@
   <div class="wrap">
     <div class="tag">FORMULES</div>
     <h2 class="h">Cours particuliers</h2>
-    <p class="lead">Les formules détaillées (tarifs, durées, packs) arrivent bientôt. Deux formats sont d'ores et déjà proposés :</p>
+    <p class="lead">Les formules détaillées (tarifs, durées, packs) arrivent bientôt. Deux formats sont d'ores et déjà proposés, en petit comité :</p>
     <div class="plans">
       <div class="plan-card">
         <div class="top-strip"></div>
@@ -386,6 +490,13 @@
         <p>Une séance à deux, pour progresser ensemble tout en gardant un suivi personnalisé.</p>
         <a href="#reservation" class="btn btn-fill">Me contacter</a>
       </div>
+    </div>
+    <div class="plan-extra">
+      <div>
+        <h3>Cours collectif — sur demande</h3>
+        <p>À titre exceptionnel, un cours pour 2 élèves et plus peut être organisé. Les séances individuelles et en duo restent le cœur de mon accompagnement : écris-moi pour étudier la demande.</p>
+      </div>
+      <a href="#reservation" class="btn btn-ghost">Faire une demande</a>
     </div>
   </div>
 </section>
@@ -403,12 +514,12 @@
         <div class="handle">@tenniswithcodi</div>
       </div>
       <div class="content-copy">
-        <div class="tag">SUR INSTAGRAM</div>
+        <div class="tag">SUR LES RÉSEAUX</div>
         <h2 class="h">Une vidéo, une correction</h2>
-        <p class="lead">Toutes les 2 semaines, une vidéo de training décortique un point précis du jeu — la même approche que sur le court, en plus court.</p>
+        <p class="lead">Sur les réseaux (Instagram, TikTok et YouTube), une vidéo de training toutes les 2 semaines décortique un point précis du jeu — la même approche que sur le court, en plus court.</p>
         <ul>
           <li><span class="dash"></span>Coaching sur des points ciblés, faciles à retenir</li>
-          <li><span class="dash"></span>Un nouveau training chaque semaine</li>
+          <li><span class="dash"></span>2 à 3 nouvelles vidéos par semaine</li>
           <li><span class="dash"></span>Un prolongement naturel du programme annuel</li>
         </ul>
       </div>
@@ -437,66 +548,86 @@
   <div class="wrap">
     <div class="tag">DISPONIBILITÉS</div>
     <h2 class="h">L'agenda de la semaine</h2>
-    <p class="lead">Créneaux du lundi au dimanche, 8h – 20h. Les disponibilités sont mises à jour par Adrien — un message via le formulaire ci-dessous suffit pour réserver un créneau libre.</p>
+    <p class="lead">Créneaux du lundi au dimanche, 8h – 22h. Les disponibilités sont mises à jour par Adrien — un message via le formulaire ci-dessous suffit pour réserver un créneau libre.</p>
 
     <div class="agenda-scroll">
+      <div class="hour-grid daylist static-agenda" id="staticAgenda"><p class="static-note">Aperçu des horaires de base (8h – 22h). Ouvrez la page dans un navigateur (Safari, Chrome) pour voir l’agenda en direct.</p><details open><summary>Lundi</summary><div class="daylist-rows"><div class="dl-row"><div class="hcell">8h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">9h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">10h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">11h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">12h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">13h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">14h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">15h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">16h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">17h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">18h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">19h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">20h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">21h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div></div></details><details><summary>Mardi</summary><div class="daylist-rows"><div class="dl-row"><div class="hcell">8h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">9h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">10h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">11h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">12h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">13h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">14h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">15h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">16h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">17h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">18h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">19h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">20h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">21h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div></div></details><details><summary>Mercredi</summary><div class="daylist-rows"><div class="dl-row"><div class="hcell">8h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">9h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">10h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">11h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">12h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">13h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">14h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">15h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">16h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">17h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">18h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">19h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">20h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">21h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div></div></details><details><summary>Jeudi</summary><div class="daylist-rows"><div class="dl-row"><div class="hcell">8h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">9h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">10h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">11h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">12h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">13h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">14h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">15h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">16h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">17h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">18h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">19h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">20h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">21h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div></div></details><details><summary>Vendredi</summary><div class="daylist-rows"><div class="dl-row"><div class="hcell">8h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">9h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">10h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">11h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">12h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">13h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">14h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">15h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">16h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">17h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">18h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">19h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">20h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">21h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div></div></details><details><summary>Samedi</summary><div class="daylist-rows"><div class="dl-row"><div class="hcell">8h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">9h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">10h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">11h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">12h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">13h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">14h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">15h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">16h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">17h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">18h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">19h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">20h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">21h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div></div></details><details><summary>Dimanche</summary><div class="daylist-rows"><div class="dl-row"><div class="hcell">8h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">9h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">10h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">11h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">12h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">13h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">14h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">15h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">16h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">17h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">18h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">19h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">20h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div><div class="dl-row"><div class="hcell">21h</div><div class="slot dispo" style="--c:#f4d000;--t:#12161c"><span>Complexe Suzanne Lenglen</span><span>libre</span></div></div></div></details></div>
       <div class="hour-grid" id="agendaGrid"></div>
     </div>
     <div class="agenda-note" id="agendaStatus"></div>
+    <div class="legend-title">Code couleur · où se déroule le cours</div>
+    <div class="clubs-legend" id="clubLegend"><div class="club-card" style="--c:#d64545"><span class="club-dot"></span><span class="club-body"><strong>Club du Fruit Défendu</strong><em>Rueil-Malmaison (92) · bords de Seine</em><span>Terre battue en intérieur · greenset en extérieur</span><span class="club-tr">RER A Rueil-Malmaison, puis ~10 min en voiture ou à vélo</span></span></div><div class="club-card" style="--c:#2f6fe4"><span class="club-dot"></span><span class="club-body"><strong>Tennis Club de Chaville</strong><em>Chaville (92) · aux portes de Paris</em><span>Greenset en intérieur et en extérieur</span><span class="club-tr">RER C Chaville-Rive Gauche ou Chaville-Vélizy</span></span></div><div class="club-card" style="--c:#f4d000"><span class="club-dot"></span><span class="club-body"><strong>Complexe Suzanne Lenglen</strong><em>Issy-les-Moulineaux / Paris 15e · Porte de Sèvres</em><span>Greenset en extérieur</span><span class="club-tr">Tram T2 Suzanne Lenglen · métro 8 Balard</span></span></div><div class="club-card" style="--c:#f28a1e"><span class="club-dot"></span><span class="club-body"><strong>Complexe Rigoulot</strong><em>Paris 15e · Porte de Brancion</em><span>Greenset en intérieur et en extérieur</span><span class="club-tr">Tram T3a Porte de Brancion · métro 13 Porte de Vanves</span></span></div><div class="club-card" style="--c:#2f9e5b"><span class="club-dot"></span><span class="club-body"><strong>Urban Soccer Puteaux</strong><em>Île de Puteaux (92) · près de La Défense</em><span>Greenset en extérieur</span><span class="club-tr">Tram T2 Puteaux · La Défense (M1, RER A) à proximité</span></span></div><div class="club-card" style="--c:#8e5bd6"><span class="club-dot"></span><span class="club-body"><strong>À domicile</strong><em>Paris &amp; 92/78 · chez vous</em><span>Sur votre terrain de tennis</span><span class="club-tr">Adrien se déplace sur votre secteur</span></span></div></div>
+    <p class="legend-hint">Cliquez sur un lieu pour le repérer dans l’agenda. Informations de trajet indicatives : vérifiez votre itinéraire avant de vous déplacer.</p>
   </div>
 </section>
+
 <section class="reservation" id="reservation">
   <div class="wrap">
     <div class="tag">RÉSERVER</div>
     <h2 class="h">Réserver un créneau</h2>
     <p class="lead">Choisissez un jour, une heure de début et la durée souhaitée — on vérifie tout de suite si le créneau est libre sur l'agenda ci-dessus.</p>
-<form class="res-form" id="resForm" action="https://formspree.io/f/xjyyoprp" method="POST">
-  <input type="hidden" name="_subject" value="Nouvelle réservation — Tennis with Codi">
-  <div>
-    <label for="r-nom">Nom</label>
-    <input id="r-nom" name="nom" type="text" placeholder="Votre nom" required>
-  </div>
-  <div>
-    <label for="r-tel">Téléphone</label>
-    <input id="r-tel" name="telephone" type="tel" placeholder="06 00 00 00 00" required>
-  </div>
-  <div>
-    <label for="r-jour">Jour</label>
-    <select id="r-jour" name="jour" required>
-      <option value="">Choisir un jour</option>
-      <option value="Lun">Lundi</option>
-      <option value="Mar">Mardi</option>
-      <option value="Mer">Mercredi</option>
-      <option value="Jeu">Jeudi</option>
-      <option value="Ven">Vendredi</option>
-      <option value="Sam">Samedi</option>
-      <option value="Dim">Dimanche</option>
-    </select>
-  </div>
-  <div>
-    <label for="r-heure">Heure de début</label>
-    <select id="r-heure" name="heure" required>
-      <option value="">Choisir une heure</option>
-      <option value="8">8h</option><option value="9">9h</option><option value="10">10h</option>
-      <option value="11">11h</option><option value="12">12h</option><option value="13">13h</option>
-      <option value="14">14h</option><option value="15">15h</option><option value="16">16h</option>
-      <option value="17">17h</option><option value="18">18h</option><option value="19">19h</option>
-    </select>
-  </div>
-  <div class="full">
-    <label for="r-duree">Durée</label>
-    <select id="r-duree" name="duree" required>
-      <option value="1">1h</option>
-      <option value="1.5">1h30</option>
-      <option value="2">2h</option>
-      <option value="2.5">2h30</option>
-      <option value="3">3h</option>
-      <option value="3.5">3h30</option>
-    </select>
-  </div>
-  <button type="submit" class="btn btn-fill">Vérifier &amp; réserver</button>
-  <p class="res-msg" id="resMsg"></p>
-</form>
+    <form class="res-form" id="resForm" action="mailto:adriencodino@icloud.com" method="post" enctype="text/plain">
+      <div>
+        <label for="r-nom">Nom</label>
+        <input id="r-nom" name="r-nom" type="text" placeholder="Votre nom" required>
+      </div>
+      <div>
+        <label for="r-tel">Téléphone</label>
+        <input id="r-tel" name="r-tel" type="tel" placeholder="06 00 00 00 00" required>
+      </div>
+      <div>
+        <label for="r-jour">Jour</label>
+        <select id="r-jour" name="r-jour" required>
+          <option value="">Choisir un jour</option>
+          <option value="Lun">Lundi</option>
+          <option value="Mar">Mardi</option>
+          <option value="Mer">Mercredi</option>
+          <option value="Jeu">Jeudi</option>
+          <option value="Ven">Vendredi</option>
+          <option value="Sam">Samedi</option>
+          <option value="Dim">Dimanche</option>
+        </select>
+      </div>
+      <div>
+        <label for="r-heure">Heure de début</label>
+        <select id="r-heure" name="r-heure" required>
+          <option value="">Choisir une heure</option>
+          <option value="8">8h</option><option value="9">9h</option><option value="10">10h</option>
+          <option value="11">11h</option><option value="12">12h</option><option value="13">13h</option>
+          <option value="14">14h</option><option value="15">15h</option><option value="16">16h</option>
+          <option value="17">17h</option><option value="18">18h</option><option value="19">19h</option><option value="20">20h</option><option value="21">21h</option>
+        </select>
+      </div>
+      <div>
+        <label for="r-lieu">Lieu souhaité (facultatif)</label>
+        <select id="r-lieu" name="r-lieu"><option value="">Lieu prévu dans l’agenda</option><option value="rouge">Club du Fruit Défendu</option><option value="bleu">Tennis Club de Chaville</option><option value="jaune">Complexe Suzanne Lenglen</option><option value="orange">Complexe Rigoulot</option><option value="vert">Urban Soccer Puteaux</option><option value="violet">À domicile</option><option value="autre">Autre lieu (à préciser)</option></select>
+      </div>
+      <div>
+        <label for="r-lieu-info">Précision sur le lieu</label>
+        <input id="r-lieu-info" name="r-lieu-info" type="text" placeholder="Adresse, ville, quartier…">
+      </div>
+      <div>
+        <label for="r-nb">Participants</label>
+        <select id="r-nb" name="r-nb" required>
+          <option value="1">1 élève (solo)</option>
+          <option value="2">2 élèves (duo)</option>
+          <option value="3">3 élèves et + (cours collectif, sur demande)</option>
+        </select>
+      </div>
+      <div>
+        <label for="r-duree">Durée</label>
+        <select id="r-duree" name="r-duree" required>
+          <option value="1">1h</option>
+          <option value="1.5">1h30</option>
+          <option value="2">2h</option>
+          <option value="2.5">2h30</option>
+          <option value="3">3h</option>
+          <option value="3.5">3h30</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-fill">Vérifier &amp; réserver</button>
+      <p class="res-msg" id="resMsg"></p>
+    </form>
   </div>
 </section>
 
@@ -507,28 +638,26 @@
       <h2 class="h">Envie de progresser ?</h2>
       <p class="lead">Un message avec ton niveau et ce que tu veux travailler, et Adrien te recontacte pour caler la séance.</p>
       <div class="contact-mini">
-        <span>Tél. 06 52 69 55 23</span>
-        <span>adriencodino@icloud.com</span>
+        <a href="tel:+33652695523">Tél. 06 52 69 55 23</a>
+        <a href="mailto:adriencodino@icloud.com">adriencodino@icloud.com</a>
         <span>@tenniswithcodi</span>
       </div>
     </div>
-    <form class="res-form" id="contactForm" action="https://formspree.io/f/xjyyoprp" method="POST">
-  <input type="hidden" name="_subject" value="Nouveau message — Tennis with Codi">
-  <div>
-    <label for="f-nom">Nom</label>
-    <input id="f-nom" name="nom" type="text" placeholder="Votre nom" required>
-  </div>
-  <div>
-    <label for="f-coord">Coordonnées</label>
-    <input id="f-coord" name="coord" type="text" placeholder="Téléphone ou email" required>
-  </div>
-  <div>
-    <label for="f-objectif">Objectif</label>
-    <textarea id="f-objectif" name="objectif" placeholder="Votre niveau actuel et ce que vous souhaitez travailler en particulier" required></textarea>
-  </div>
-  <button type="submit" class="btn btn-fill">Envoyer le message</button>
-  <p class="res-msg" id="contactMsg"></p>
-</form>
+    <form class="contact-form" id="contactForm" action="mailto:adriencodino@icloud.com" method="post" enctype="text/plain">
+      <div>
+        <label for="f-nom">Nom</label>
+        <input id="f-nom" name="nom" type="text" placeholder="Votre nom" required>
+      </div>
+      <div>
+        <label for="f-coord">Coordonnées</label>
+        <input id="f-coord" name="coord" type="text" placeholder="Téléphone ou email" required>
+      </div>
+      <div>
+        <label for="f-objectif">Objectif</label>
+        <textarea id="f-objectif" name="objectif" placeholder="Votre niveau actuel et ce que vous souhaitez travailler en particulier" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-fill">Envoyer le message</button>
+    </form>
   </div>
 </section>
 
@@ -537,6 +666,8 @@
     <div>
       <div class="brand">TENNIS WITH CODI</div>
       <div>Coaching particulier — Paris &amp; proche banlieue (92/78)</div>
+
+      <div class="info-dev">Site développé et propulsé par Kadraa Consulting</div>
     </div>
     <div class="hero-socials footer-socials">
       <a href="https://www.instagram.com/tenniswithcodi" target="_blank" rel="noopener" aria-label="Instagram">
@@ -574,7 +705,8 @@
     <div id="adminPanelBox" style="display:none">
       <div class="tag" style="color:var(--yellow)">ESPACE PRIVÉ</div>
       <h2 class="h" style="color:#fff">Gérer les créneaux</h2>
-      <p class="lead" style="color:#c7ccd6">Clique sur un créneau pour basculer disponible / indisponible. Horaires de base 8h-20h, tous les jours.</p>
+      <p class="lead" style="color:#c7ccd6">Choisis un outil, puis clique (ou glisse) sur les créneaux : un lieu pour changer la couleur, ou « Libre / Réservé » pour basculer la disponibilité. Horaires 8h-22h, tous les jours.</p>
+      <div class="palette" id="adminPalette"></div>
       <div class="agenda-scroll" style="margin-top:28px">
         <div class="hour-grid dark" id="adminGrid"></div>
       </div>
@@ -587,20 +719,52 @@
 <script>
 (function(){
   var DAYS = ["Lun","Mar","Mer","Jeu","Ven","Sam","Dim"];
-  var HOURS = [8,9,10,11,12,13,14,15,16,17,18,19,20];
+  var HOURS = [8,9,10,11,12,13,14,15,16,17,18,19,20,21];
   var ADMIN_USER = "AdrienCodino";
   var ADMIN_PASS = "CoachTennis001!";
   var DOC_PATH = "agenda/base";
-  var FORMSPREE_URL = "https://formspree.io/f/xjyyoprp";
+  var DEFAULT_CLUB = "jaune";
+
+  var CLUBS = [
+    {id:"rouge", code:"FD", color:"#d64545", text:"#fff", name:"Club du Fruit Défendu", place:"Rueil-Malmaison (92) · bords de Seine", surf:"Terre battue en intérieur · greenset en extérieur", transport:"RER A Rueil-Malmaison, puis ~10 min en voiture ou à vélo"},
+    {id:"bleu", code:"TCC", color:"#2f6fe4", text:"#fff", name:"Tennis Club de Chaville", place:"Chaville (92) · aux portes de Paris", surf:"Greenset en intérieur et en extérieur", transport:"RER C Chaville-Rive Gauche ou Chaville-Vélizy"},
+    {id:"jaune", code:"SL", color:"#f4d000", text:"#12161c", name:"Complexe Suzanne Lenglen", place:"Issy-les-Moulineaux / Paris 15e · Porte de Sèvres", surf:"Greenset en extérieur", transport:"Tram T2 Suzanne Lenglen · métro 8 Balard"},
+    {id:"orange", code:"RIG", color:"#f28a1e", text:"#12161c", name:"Complexe Rigoulot", place:"Paris 15e · Porte de Brancion", surf:"Greenset en intérieur et en extérieur", transport:"Tram T3a Porte de Brancion · métro 13 Porte de Vanves"},
+    {id:"vert", code:"USP", color:"#2f9e5b", text:"#fff", name:"Urban Soccer Puteaux", place:"Île de Puteaux (92) · près de La Défense", surf:"Greenset en extérieur", transport:"Tram T2 Puteaux · La Défense (M1, RER A) à proximité"},
+    {id:"violet", code:"DOM", color:"#8e5bd6", text:"#fff", name:"À domicile", place:"Paris & 92/78 · chez vous", surf:"Sur votre terrain de tennis", transport:"Adrien se déplace sur votre secteur"}
+  ];
+  var CLUB_BY_ID = {};
+  CLUBS.forEach(function(c){ CLUB_BY_ID[c.id] = c; });
+
+  var latestSlots = {};
+  var dbRef = null;
+  var usingFallback = false;
+  var filterClub = null;
+  var brush = "jaune";
+  var painting = false;
+  var pending = {};
+  var FULLDAY = ["Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi","Dimanche"];
+  var mobileDay = (new Date().getDay() + 6) % 7;
+  var mq = window.matchMedia ? window.matchMedia("(max-width:720px)") : null;
+  function isMobile(){ return !!(mq && mq.matches); }
 
   function keyFor(day, hour){ return day + "_" + hour; }
+  function isDispo(k){ return latestSlots.hasOwnProperty(k) ? !!latestSlots[k] : true; }
+  function clubAt(k){ return CLUB_BY_ID[latestSlots["c_" + k]] || CLUB_BY_ID[DEFAULT_CLUB]; }
+  function ssGet(k){ try{ return sessionStorage.getItem(k); }catch(e){ return null; } }
+  function ssSet(k,v){ try{ sessionStorage.setItem(k,v); }catch(e){} }
+  function adminOpen(){ return document.getElementById("adminPanelBox").style.display !== "none"; }
 
-  function renderGrid(containerId, slotsData, interactive, onToggle){
+  function renderGrid(containerId, interactive){
     var grid = document.getElementById(containerId);
     if(!grid) return;
     grid.innerHTML = "";
     grid.classList.toggle("admin", !!interactive);
-    grid.appendChild(document.createElement("div")); // coin vide
+    grid.classList.toggle("filtering", !interactive && !!filterClub);
+    var mobile = isMobile();
+    grid.classList.toggle("daylist", mobile);
+    if(mobile){ renderDayList(grid, interactive); return; }
+    grid.appendChild(document.createElement("div"));
     DAYS.forEach(function(day){
       var d = document.createElement("div");
       d.className = "daylabel";
@@ -613,42 +777,152 @@
       hc.textContent = hour + "h";
       grid.appendChild(hc);
       DAYS.forEach(function(day){
-        var k = keyFor(day, hour);
-        var dispo = slotsData.hasOwnProperty(k) ? !!slotsData[k] : true;
+        var k = keyFor(day, hour), dispo = isDispo(k), c = clubAt(k);
         var s = document.createElement("div");
-        s.className = "slot " + (dispo ? "dispo" : "pris");
-        s.textContent = dispo ? "libre" : "—";
+        s.className = "slot " + (dispo ? "dispo" : "pris") + ((filterClub && c.id === filterClub) ? " on" : "");
+        s.style.setProperty("--c", c.color);
+        s.style.setProperty("--t", c.text);
+        s.title = c.name + (dispo ? " — libre" : " — réservé");
+        s.textContent = (dispo ? "libre · " : "pris · ") + c.code;
         if(interactive){
-          s.addEventListener("click", function(){ onToggle(k, !dispo); });
+          s.addEventListener("pointerdown", function(){ painting = true; pending = {}; paintCell(k); });
+          s.addEventListener("pointerenter", function(){ if(painting) paintCell(k); });
         }
         grid.appendChild(s);
       });
     });
   }
 
-  var latestSlots = {};
-  var dbRef = null;
+  function renderDayList(grid, interactive){
+    var tabs = document.createElement("div");
+    tabs.className = "daytabs";
+    DAYS.forEach(function(day, i){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = day;
+      b.className = (i === mobileDay) ? "active" : "";
+      b.addEventListener("click", function(){ mobileDay = i; refreshGrids(); });
+      tabs.appendChild(b);
+    });
+    grid.appendChild(tabs);
+    var title = document.createElement("div");
+    title.className = "dl-title";
+    title.textContent = FULLDAY[mobileDay] + " · 8h – 22h";
+    grid.appendChild(title);
+    var rows = document.createElement("div");
+    rows.className = "daylist-rows";
+    var day = DAYS[mobileDay];
+    HOURS.forEach(function(hour){
+      var k = keyFor(day, hour), dispo = isDispo(k), c = clubAt(k);
+      var row = document.createElement("div");
+      row.className = "dl-row";
+      var hc = document.createElement("div");
+      hc.className = "hcell";
+      hc.textContent = hour + "h";
+      var s = document.createElement("div");
+      s.className = "slot " + (dispo ? "dispo" : "pris") + ((filterClub && c.id === filterClub) ? " on" : "");
+      s.style.setProperty("--c", c.color);
+      s.style.setProperty("--t", c.text);
+      var n = document.createElement("span");
+      n.textContent = c.name;
+      var st = document.createElement("span");
+      st.textContent = dispo ? "libre" : "réservé";
+      s.appendChild(n);
+      s.appendChild(st);
+      if(interactive){
+        s.addEventListener("click", function(){
+          pending = {};
+          paintCell(k);
+          var p = pending; pending = {};
+          writePatch(p);
+        });
+      }
+      row.appendChild(hc);
+      row.appendChild(s);
+      rows.appendChild(row);
+    });
+    grid.appendChild(rows);
+  }
 
-  var usingFallback = false;
+  function refreshGrids(){
+    renderGrid("agendaGrid", false);
+    if(adminOpen()) renderGrid("adminGrid", true);
+  }
 
-  function localToggle(k, val){
-    latestSlots[k] = val;
-    try{ localStorage.setItem("twc_agenda", JSON.stringify(latestSlots)); }catch(e){}
-    renderGrid("agendaGrid", latestSlots, false);
-    if(document.getElementById("adminPanelBox").style.display !== "none"){
-      renderGrid("adminGrid", latestSlots, true, localToggle);
+  function writePatch(patch){
+    if(usingFallback){ try{ localStorage.setItem("twc_agenda", JSON.stringify(latestSlots)); }catch(e){} return; }
+    if(!dbRef) return;
+    function fail(){
+      var el = document.getElementById("adminSyncStatus");
+      if(el) el.textContent = "Écriture impossible — vérifie tes droits d’accès sur ce lien (accès Éditeur/Contributeur requis).";
     }
+    dbRef.update(patch).catch(function(err){
+      if(err && err.code === "invalid_argument"){ dbRef.set(patch).catch(fail); } else { fail(); }
+    });
+  }
+
+  function persist(patch){
+    Object.keys(patch).forEach(function(p){ latestSlots[p] = patch[p]; });
+    refreshGrids();
+    writePatch(patch);
+  }
+
+  function paintCell(k){
+    if(pending.hasOwnProperty(k) || pending.hasOwnProperty("c_" + k)) return;
+    var p = {};
+    if(brush === "toggle"){ p[k] = !isDispo(k); } else { p["c_" + k] = brush; }
+    Object.keys(p).forEach(function(q){ pending[q] = p[q]; latestSlots[q] = p[q]; });
+    refreshGrids();
+  }
+  function endPaint(){
+    if(!painting) return;
+    painting = false;
+    var p = pending; pending = {};
+    if(Object.keys(p).length) writePatch(p);
+  }
+  document.addEventListener("pointerup", endPaint);
+  document.addEventListener("pointercancel", endPaint);
+  if(mq){
+    var onMq = function(){ refreshGrids(); };
+    if(mq.addEventListener){ mq.addEventListener("change", onMq); } else if(mq.addListener){ mq.addListener(onMq); }
+  }
+
+  function renderPalette(){
+    var box = document.getElementById("adminPalette");
+    box.innerHTML = "";
+    CLUBS.concat([{id:"toggle", color:"#fff", name:"Libre / Réservé"}]).forEach(function(c){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "tool" + (brush === c.id ? " active" : "");
+      b.innerHTML = '<i style="background:' + c.color + '"></i>' + c.name;
+      b.addEventListener("click", function(){ brush = c.id; renderPalette(); });
+      box.appendChild(b);
+    });
+  }
+
+  function renderLegend(){
+    var box = document.getElementById("clubLegend");
+    box.innerHTML = "";
+    CLUBS.forEach(function(c){
+      var d = document.createElement("button");
+      d.type = "button";
+      d.className = "club-card" + (filterClub === c.id ? " active" : "");
+      d.setAttribute("aria-pressed", filterClub === c.id ? "true" : "false");
+      d.style.setProperty("--c", c.color);
+      d.innerHTML = '<span class="club-dot"></span><span class="club-body"><strong>' + c.name + '</strong><em>' + c.place + '</em><span>' + c.surf + '</span><span class="club-tr">' + c.transport + '</span></span>';
+      d.addEventListener("click", function(){
+        filterClub = (filterClub === c.id) ? null : c.id;
+        renderLegend();
+        renderGrid("agendaGrid", false);
+      });
+      box.appendChild(d);
+    });
   }
 
   function localFallbackRender(){
     usingFallback = true;
-    var saved = {};
-    try{ saved = JSON.parse(localStorage.getItem("twc_agenda") || "{}"); }catch(e){}
-    latestSlots = saved;
-    renderGrid("agendaGrid", latestSlots, false);
-    if(document.getElementById("adminPanelBox").style.display !== "none"){
-      renderGrid("adminGrid", latestSlots, true, localToggle);
-    }
+    try{ latestSlots = JSON.parse(localStorage.getItem("twc_agenda") || "{}"); }catch(e){ latestSlots = {}; }
+    refreshGrids();
     document.getElementById("agendaStatus").textContent = "Aperçu local (synchronisation en direct indisponible sur cette vue).";
   }
 
@@ -658,70 +932,50 @@
       if(!db){ localFallbackRender(); return; }
       dbRef = db.doc(DOC_PATH);
       dbRef.onSnapshot(function(snap){
-        latestSlots = (snap.exists && snap.data() && snap.data().slots) ? snap.data().slots : {};
-        renderGrid("agendaGrid", latestSlots, false);
+        latestSlots = (snap.exists && snap.data()) ? snap.data() : {};
+        refreshGrids();
         document.getElementById("agendaStatus").textContent = "Disponibilités mises à jour en direct par Adrien.";
-        if(document.getElementById("adminPanelBox").style.display !== "none"){
-          renderAdminGrid();
-        }
-      }, function(err){
-        localFallbackRender();
-      });
+      }, function(){ localFallbackRender(); });
     }).catch(function(){ localFallbackRender(); });
   }
 
-  function renderAdminGrid(){
-    renderGrid("adminGrid", latestSlots, true, function(k, val){
-      var patch = {}; patch[k] = val;
-      if(!dbRef){ return; }
-      dbRef.update(patch).catch(function(err){
-        if(err && err.code === "invalid_argument"){
-          dbRef.set(patch).catch(function(){
-            document.getElementById("adminSyncStatus").textContent = "Écriture impossible — vérifie tes droits d'accès sur ce lien.";
-          });
-        } else {
-          document.getElementById("adminSyncStatus").textContent = "Écriture impossible — vérifie tes droits d'accès sur ce lien (accès Éditeur/Contributeur requis).";
-        }
-      });
+  (function(){
+    var sel = document.getElementById("r-lieu");
+    sel.innerHTML = "";
+    var o0 = document.createElement("option");
+    o0.value = ""; o0.textContent = "Lieu prévu dans l’agenda";
+    sel.appendChild(o0);
+    CLUBS.forEach(function(c){
+      var o = document.createElement("option");
+      o.value = c.id; o.textContent = c.name;
+      sel.appendChild(o);
     });
+    var oa = document.createElement("option");
+    oa.value = "autre"; oa.textContent = "Autre lieu (à préciser)";
+    sel.appendChild(oa);
+  })();
+
+  var staticEl = document.getElementById("staticAgenda");
+  if(staticEl && staticEl.parentNode){ staticEl.parentNode.removeChild(staticEl); }
+  try{ renderLegend(); }catch(e){}
+  try{ refreshGrids(); }catch(e){
+    var stEl = document.getElementById("agendaStatus");
+    if(stEl) stEl.textContent = "Agenda momentanément indisponible — contactez Adrien directement.";
   }
+  try{ subscribeAgenda(); }catch(e){ try{ localFallbackRender(); }catch(e2){} }
 
-  subscribeAgenda();
+  // ----- Formulaire de contact -----
+  document.getElementById("contactForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var nom = document.getElementById("f-nom").value;
+    var coord = document.getElementById("f-coord").value;
+    var objectif = document.getElementById("f-objectif").value;
+    var subject = encodeURIComponent("Demande de cours — " + nom);
+    var body = encodeURIComponent("Nom : " + nom + "\nCoordonnées : " + coord + "\n\nObjectif :\n" + objectif);
+    window.location.href = "mailto:adriencodino@icloud.com?subject=" + subject + "&body=" + body;
+  });
 
-  // ----- Formulaire de contact (envoi via Formspree) -----
-  var contactForm = document.getElementById("contactForm");
-  if(contactForm){
-    contactForm.addEventListener("submit", function(e){
-      e.preventDefault();
-      var form = e.target;
-      var btn = form.querySelector("button[type=submit]");
-      var msg = document.getElementById("contactMsg");
-      btn.disabled = true;
-      msg.textContent = "Envoi en cours…";
-      msg.className = "res-msg";
-      fetch(FORMSPREE_URL, {
-        method: "POST",
-        body: new FormData(form),
-        headers: { "Accept": "application/json" }
-      }).then(function(r){
-        if(r.ok){
-          form.reset();
-          msg.textContent = "Message envoyé ! Adrien te recontacte très vite.";
-          msg.className = "res-msg success";
-        } else {
-          msg.textContent = "Erreur lors de l'envoi, merci de réessayer.";
-          msg.className = "res-msg error";
-        }
-        btn.disabled = false;
-      }).catch(function(){
-        msg.textContent = "Erreur réseau, merci de réessayer.";
-        msg.className = "res-msg error";
-        btn.disabled = false;
-      });
-    });
-  }
-
-  // ----- Réservation (vérifie les conflits sur l'agenda partagé, puis envoie via Formspree) -----
+  // ----- Réservation (vérifie les conflits sur l'agenda partagé) -----
   var DAY_LABEL = {Lun:"lundi",Mar:"mardi",Mer:"mercredi",Jeu:"jeudi",Ven:"vendredi",Sam:"samedi",Dim:"dimanche"};
   var DUR_LABEL = {"1":"1h","1.5":"1h30","2":"2h","2.5":"2h30","3":"3h","3.5":"3h30"};
 
@@ -733,95 +987,76 @@
 
   document.getElementById("resForm").addEventListener("submit", function(e){
     e.preventDefault();
-    var form = e.target;
-    var btn = form.querySelector("button[type=submit]");
     var nom = document.getElementById("r-nom").value.trim();
     var tel = document.getElementById("r-tel").value.trim();
     var jour = document.getElementById("r-jour").value;
     var startHour = parseInt(document.getElementById("r-heure").value, 10);
     var duree = parseFloat(document.getElementById("r-duree").value);
+    var nb = document.getElementById("r-nb").value;
+    var collectif = (nb === "3");
+    var NB_LABEL = {"1":"1 élève (solo)","2":"2 élèves (duo)","3":"3 élèves et + — cours collectif (demande exceptionnelle)"};
 
-    if(!jour || isNaN(startHour) || isNaN(duree)){ setResMsg("Merci de remplir tous les champs.", "error"); return; }
+    if(!jour || !startHour || !duree){ setResMsg("Merci de remplir tous les champs.", "error"); return; }
 
     var blocks = Math.ceil(duree);
     var coveredHours = [];
     for(var i = 0; i < blocks; i++){ coveredHours.push(startHour + i); }
 
-    if(coveredHours[coveredHours.length - 1] > 20){
-      setResMsg("Cette durée dépasse l'horaire de fermeture (20h) — choisis un créneau plus tôt ou plus court.", "error");
+    if(coveredHours[coveredHours.length - 1] > 21){
+      setResMsg("Cette durée dépasse l’horaire de fermeture (22h) — choisis un créneau plus tôt ou plus court.", "error");
       return;
     }
 
-    var conflict = coveredHours.some(function(h){
-      var k = keyFor(jour, h);
-      return latestSlots.hasOwnProperty(k) && latestSlots[k] === false;
-    });
+    var conflict = coveredHours.some(function(h){ return !isDispo(keyFor(jour, h)); });
     if(conflict){
       setResMsg("Ce créneau n'est pas disponible — quelqu'un d'autre l'a déjà réservé. Merci d'en choisir un autre.", "error");
       return;
     }
 
-    // Envoi de la demande à Formspree (uniquement si le créneau est libre)
-    var data = new FormData(form);
-    data.append("jour_complet", DAY_LABEL[jour]);
-    data.append("creneaux", coveredHours.map(function(h){ return h + "h"; }).join(", "));
-    data.append("duree_label", DUR_LABEL[String(duree)]);
+    var clubIds = {};
+    coveredHours.forEach(function(h){ clubIds[clubAt(keyFor(jour, h)).id] = 1; });
+    if(Object.keys(clubIds).length > 1){
+      setResMsg("Ce créneau chevauche deux lieux différents — choisis un horaire sur un seul lieu (voir les couleurs de l’agenda).", "error");
+      return;
+    }
+    var agendaClub = clubAt(keyFor(jour, coveredHours[0]));
+    var lieu = agendaClub.name;
+    var wish = document.getElementById("r-lieu").value;
+    var wishInfo = document.getElementById("r-lieu-info").value.trim();
+    var wishName = wish === "autre" ? "Autre lieu" : (CLUB_BY_ID[wish] ? CLUB_BY_ID[wish].name : "");
+    var changeAsked = (wish === "autre") || (wish && wish !== agendaClub.id) || (!wish && wishInfo);
+    var wishLine = "";
+    if(changeAsked){
+      wishLine = "\nLieu souhaité : " + (wishName || "à préciser") + (wishInfo ? " — " + wishInfo : "") + "\n(différent du lieu prévu dans l’agenda : demande de modification à étudier)";
+    }
 
-    btn.disabled = true;
-    setResMsg("Envoi en cours…", "");
+    // Réservation optimiste : on bloque les créneaux concernés
+    var patch = {};
+    coveredHours.forEach(function(h){ patch[keyFor(jour, h)] = false; });
+    persist(patch);
 
-    fetch(FORMSPREE_URL, {
-      method: "POST",
-      body: data,
-      headers: { "Accept": "application/json" }
-    }).then(function(r){
-      if(!r.ok){
-        setResMsg("Erreur lors de l'envoi, merci de réessayer.", "error");
-        btn.disabled = false;
-        return;
-      }
-
-      // Réservation optimiste : on bloque les créneaux concernés
-      var patch = {};
-      coveredHours.forEach(function(h){ patch[keyFor(jour, h)] = false; latestSlots[keyFor(jour, h)] = false; });
-      renderGrid("agendaGrid", latestSlots, false);
-      if(document.getElementById("adminPanelBox").style.display !== "none"){
-        if(usingFallback){ renderGrid("adminGrid", latestSlots, true, localToggle); } else { renderAdminGrid(); }
-      }
-      if(usingFallback){
-        try{ localStorage.setItem("twc_agenda", JSON.stringify(latestSlots)); }catch(err){}
-      } else if(dbRef){
-        dbRef.update(patch).catch(function(err){
-          if(err && err.code === "invalid_argument"){ dbRef.set(patch).catch(function(){}); }
-          // écriture refusée (droits insuffisants) : le créneau reste réservé visuellement pour ce visiteur,
-          // la confirmation définitive se fera par Adrien via l'espace admin à réception de l'email.
-        });
-      }
-
-      form.reset();
-      btn.disabled = false;
-      setResMsg("Créneau réservé ! Adrien a bien reçu ta demande et te confirmera rapidement.", "success");
-    }).catch(function(){
-      setResMsg("Erreur réseau, merci de réessayer.", "error");
-      btn.disabled = false;
-    });
+    var subject = encodeURIComponent("Réservation — " + nom + " — " + DAY_LABEL[jour] + " " + startHour + "h");
+    var body = encodeURIComponent(
+      "Nom : " + nom + "\nTéléphone : " + tel +
+      "\nLieu prévu : " + lieu + wishLine + "\nJour : " + DAY_LABEL[jour] + "\nParticipants : " + NB_LABEL[nb] + "\nHeure de début : " + startHour + "h\nDurée : " + DUR_LABEL[String(duree)] +
+      "\nCréneaux concernés : " + coveredHours.map(function(h){ return h + "h"; }).join(", ")
+    );
+    setResMsg(collectif ? "Demande transmise ! Les cours collectifs sont exceptionnels : Adrien te confirmera s’il peut l’organiser. Un email pré-rempli s’ouvre." : changeAsked ? "Créneau réservé ! Ta demande de lieu est transmise à Adrien, qui te dira s’il peut s’arranger. Un email pré-rempli s’ouvre." : "Créneau réservé ! Un email pré-rempli s'ouvre pour confirmer avec Adrien.", "success");
+    window.location.href = "mailto:adriencodino@icloud.com?subject=" + subject + "&body=" + body;
   });
 
   // ----- Espace admin (accès par lien direct + mot de passe) -----
   function showLoggedIn(){
     document.getElementById("adminLoginBox").style.display = "none";
     document.getElementById("adminPanelBox").style.display = "block";
-    if(usingFallback){
-      renderGrid("adminGrid", latestSlots, true, localToggle);
-    } else {
-      renderAdminGrid();
-    }
+    renderPalette();
+    refreshGrids();
   }
   function checkHash(){
     var zone = document.getElementById("adminZone");
     if(location.hash === "#admin"){
       zone.style.display = "block";
-      if(sessionStorage.getItem("twc_admin_ok") === "1"){ showLoggedIn(); }
+      if(ssGet("twc_admin_ok") === "1"){ showLoggedIn(); }
       zone.scrollIntoView({behavior:"smooth"});
     } else {
       zone.style.display = "none";
@@ -835,7 +1070,7 @@
     var u = document.getElementById("a-user").value.trim();
     var p = document.getElementById("a-pass").value;
     if(u === ADMIN_USER && p === ADMIN_PASS){
-      sessionStorage.setItem("twc_admin_ok", "1");
+      ssSet("twc_admin_ok","1");
       document.getElementById("adminLoginError").textContent = "";
       showLoggedIn();
     } else {
@@ -844,7 +1079,7 @@
   });
 
   document.getElementById("adminLogout").addEventListener("click", function(){
-    sessionStorage.removeItem("twc_admin_ok");
+    ssSet("twc_admin_ok","");
     document.getElementById("adminPanelBox").style.display = "none";
     document.getElementById("adminLoginBox").style.display = "block";
   });
