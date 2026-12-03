@@ -4,6 +4,58 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tennis with Codi — Coaching particulier</title>
+<meta name="description" content="Cours de tennis particuliers et en duo à Paris, dans les Hauts-de-Seine (92) et les Yvelines (78) avec Adrien Codino, coach diplômé. Progressez à votre rythme.">
+
+<!-- Favicons & Web App Manifest -->
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+
+<!-- Balises Open Graph (Réseaux sociaux) -->
+<meta property="og:title" content="Tennis with Codi — Coaching particulier à Paris & 92/78">
+<meta property="og:description" content="Cours de tennis individuels et en duo avec Adrien Codino. Technique, tactique et régularité.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.tenniswithcodi.fr/">
+<meta property="og:image" content="https://www.tenniswithcodi.fr/photo_adrien.JPEG">
+
+<!-- Données structurées SEO LocalBusiness -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsActivityLocation",
+  "name": "Tennis with Codi",
+  "image": "https://www.tenniswithcodi.fr/photo_adrien.JPEG",
+  "@id": "https://www.tenniswithcodi.fr",
+  "url": "https://www.tenniswithcodi.fr",
+  "telephone": "+33652695523",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Paris",
+    "addressRegion": "Île-de-France",
+    "addressCountry": "FR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.8566,
+    "longitude": 2.3522
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+    ],
+    "opens": "08:00",
+    "closes": "22:00"
+  },
+  "sameAs": [
+    "https://www.instagram.com/tenniswithcodi",
+    "https://www.tiktok.com/@tenniswithcodi",
+    "https://www.youtube.com/@tenniswithcodi"
+  ]
+}
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -126,13 +178,14 @@
   /* ABOUT */
   .about-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center;margin-top:44px}
   .photo-slot{
-    aspect-ratio:4/5;border:2px dashed var(--line);border-radius:4px;
-    display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;
-    background:var(--white);color:#9a9384;font-size:13px;font-weight:600;text-align:center;padding:20px;
+    aspect-ratio:4/5;border:2px solid var(--line);border-radius:4px;
+    overflow:hidden;background:var(--white);
+  }
+  .photo-slot img{
+    width:100%;height:100%;object-fit:cover;display:block;
   }
 
   .info-dev{position: relative; left: 150%;}
-  .photo-slot .ic{width:40px;height:40px;border-radius:50%;border:2px solid var(--line)}
   .badges{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
   .badge{
     border:2px solid var(--ink);padding:9px 16px;font-size:13px;font-weight:700;border-radius:2px;
@@ -420,8 +473,7 @@
     <h2 class="h">Adrien Codino</h2>
     <div class="about-grid">
       <div class="photo-slot">
-        <div class="ic"></div>
-        Photo <br>à ajouter <!-- <img src="url_photo">-->
+        <img src="photo_adrien.JPEG" alt="Adrien Codino - Coach de tennis">
       </div>
       <div class="about-copy">
         <p class="lead">Diplômé et certifié, j'entraîne sur Paris et proche banlieue (92/78). 
