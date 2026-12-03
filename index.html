@@ -2,7 +2,6 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="google-site-verification" content="9LVpnmefjwM-GjS6lPFxgAcs5pmQg57qfNnjxF95mh0" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tennis with Codi — Coaching particulier</title>
 <meta name="description" content="Cours de tennis particuliers et en duo à Paris, dans les Hauts-de-Seine (92) et les Yvelines (78) avec Adrien Codino, coach diplômé. Progressez à votre rythme.">
@@ -86,13 +85,14 @@
 
   /* NAV */
   header.nav{
+    
     position:sticky;top:0;top:env(safe-area-inset-top,0px);z-index:50;
     background:rgba(247,244,236,0.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
     border-bottom:1px solid var(--line);
   }
   .nav-inner{max-width:1120px;margin:0 auto;padding:16px 28px;display:flex;align-items:center;justify-content:space-between}
   .brand{font-size:22px}
-  .brand span{color:var(--blue)}
+  .brand span{color:#e0ba00}
   nav.links{display:flex;gap:28px}
   nav.links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;position:relative}
   nav.links a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--yellow);transition:width .25s ease}
@@ -108,18 +108,19 @@
   @media (max-width:720px){ nav.links{display:none} }
 
   /* HERO */
+
   .hero{
-    background:var(--blue);
+    background: linear-gradient(rgba(0, 0, 0, 0.357), rgba(17, 17, 17, 0.373)), url('image3.jpg');
+    background-size: cover;
+    background-position: center;
     color:var(--white);
     position:relative;
     padding:88px 0 70px;
     overflow:hidden;
   }
+
   .hero::before{
     content:"";position:absolute;inset:0;
-    background-image:
-      linear-gradient(rgba(255,255,255,.14) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255,255,255,.14) 1px, transparent 1px);
     background-size:64px 64px;
     -webkit-mask-image:radial-gradient(ellipse at 70% 30%, black, transparent 75%);
     mask-image:radial-gradient(ellipse at 70% 30%, black, transparent 75%);
